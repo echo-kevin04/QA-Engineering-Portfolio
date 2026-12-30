@@ -6,8 +6,6 @@
 ![OWASP](https://img.shields.io/badge/Security-OWASP%20Baseline-DC2626)
 ![License: MIT](https://img.shields.io/badge/License-MIT-059669)
 
-[English](README.md) · [简体中文](README_ZH.md)
-
 ---
 
 ## Overview
@@ -46,15 +44,15 @@ flowchart LR
 
 ## Deliverables & Documentation
 
-| Deliverable | English | 简体中文 |
-| :--- | :--- | :--- |
-| Requirements & Test Plan | [01_requirements_and_test_plan.md](docs/en/01_requirements_and_test_plan.md) | [01_需求分析与测试计划.md](docs/zh/01_需求分析与测试计划.md) |
-| Team Roles, RACI & Schedule | [02_team_roles_and_schedule.md](docs/en/02_team_roles_and_schedule.md) | [02_人员分工与测试排期表.md](docs/zh/02_人员分工与测试排期表.md) |
-| Test Cases & RTM | [03_test_cases_and_rtm.md](docs/en/03_test_cases_and_rtm.md) | [03_测试用例与需求追踪矩阵.md](docs/zh/03_测试用例与需求追踪矩阵.md) |
-| Load & Security Report | [04_performance_and_security_report.md](docs/en/04_performance_and_security_report.md) | [04_性能与安全基线测试报告.md](docs/zh/04_性能与安全基线测试报告.md) |
-| Verified Bug Reports | [05_bug_reports.md](docs/en/05_bug_reports.md) | [05_真实缺陷报告清单.md](docs/zh/05_真实缺陷报告清单.md) |
-| Executive Summary & Gate | [06_test_summary_report.md](docs/en/06_test_summary_report.md) | [06_测试总结与上线质量评估报告.md](docs/zh/06_测试总结与上线质量评估报告.md) |
-| Master Excel Matrix (39 cases × 2 sheets) | [test_cases_master.xlsx](docs/test_cases_master.xlsx) | [test_cases_master.xlsx](docs/test_cases_master.xlsx) |
+| Deliverable | Document |
+| :--- | :--- |
+| Requirements & Test Plan | [01_requirements_and_test_plan.md](docs/en/01_requirements_and_test_plan.md) |
+| Team Roles, RACI & Schedule | [02_team_roles_and_schedule.md](docs/en/02_team_roles_and_schedule.md) |
+| Test Cases & RTM | [03_test_cases_and_rtm.md](docs/en/03_test_cases_and_rtm.md) |
+| Load & Security Report | [04_performance_and_security_report.md](docs/en/04_performance_and_security_report.md) |
+| Verified Bug Reports | [05_bug_reports.md](docs/en/05_bug_reports.md) |
+| Executive Summary & Gate | [06_test_summary_report.md](docs/en/06_test_summary_report.md) |
+| Master Excel Matrix (39 cases × 2 sheets) | [test_cases_master.xlsx](docs/test_cases_master.xlsx) |
 
 ## Evidence Screenshots
 
