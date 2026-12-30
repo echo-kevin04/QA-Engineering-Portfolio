@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "total": 9,
+    "passed": 1,
+    "failed": 8
+  },
+  "findings": [
+    {
+      "target": "Juice Shop",
+      "check": "CSP Header Present",
+      "status": "FAIL",
+      "severity": "Medium",
+      "evidence": "content-security-policy=MISSING"
+    },
+    {
+      "target": "Juice Shop",
+      "check": "Wildcard CORS Check",
+      "status": "FAIL",
+      "severity": "Medium",
+      "evidence": "access-control-allow-origin=*"
+    },
+    {
+      "target": "Juice Shop",
+      "check": "X-Content-Type-Options nosniff",
+      "status": "PASS",
+      "severity": "Low",
+      "evidence": "x-content-type-options=nosniff"
+    },
+    {
+      "target": "Juice Shop",
+      "check": "Login SQL Injection Bypass",
+      "status": "FAIL",
+      "severity": "Critical",
+      "evidence": "HTTP 200; token_returned=True"
+    },
+    {
+      "target": "Juice Shop",
+      "check": "Search SQLite Error Disclosure",
+      "status": "FAIL",
+      "severity": "Critical",
+      "evidence": "HTTP 500; sqlite_error_leaked=True"
+    },
+    {
+      "target": "Juice Shop",
+      "check": "Public Directory Listing (/ftp)",
+      "status": "FAIL",
+      "severity": "High",
+      "evidence": "GET /ftp -> HTTP 200"
+    },
+    {
+      "target": "Juice Shop",
+      "check": "Mass Assignment Role Escalation",
+      "status": "FAIL",
+      "severity": "Critical",
+      "evidence": "POST /api/Users (role=admin) -> HTTP 201, assigned_role=admin"
+    },
+    {
+      "target": "Restful-Booker",
+      "check": "X-Powered-By Fingerprinting Hidden",
+      "status": "FAIL",
+      "severity": "Low",
+      "evidence": "x-powered-by=Express"
+    },
+    {
+      "target": "Restful-Booker",
+      "check": "X-Content-Type-Options nosniff",
+      "status": "FAIL",
+      "severity": "Low",
+      "evidence": "x-content-type-options=MISSING"
+    }
+  ]
+}

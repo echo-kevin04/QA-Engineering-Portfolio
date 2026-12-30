@@ -1,0 +1,13 @@
+{
+  "search_queries": [
+    { "id": "JS-SRCH-01", "query": "apple", "expect_non_empty": true },
+    { "id": "JS-SRCH-02", "query": "juice", "expect_non_empty": true },
+    { "id": "JS-SRCH-03", "query": "NONEXISTENT_ITEM_XYZ999", "expect_non_empty": false }
+  ],
+  "security_probes": [
+    { "id": "JS-SEC-01", "bug_ref": "BUG-JS-001", "name": "SQLi login bypass" },
+    { "id": "JS-SEC-02", "bug_ref": "BUG-JS-002", "name": "SQLi search error disclosure" },
+    { "id": "JS-SEC-03", "bug_ref": "BUG-JS-003", "name": "Mass assignment admin role" },
+    { "id": "JS-SEC-04", "bug_ref": "BUG-JS-004", "name": "Cross-user basket IDOR" }
+  ]
+}

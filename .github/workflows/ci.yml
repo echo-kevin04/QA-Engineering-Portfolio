@@ -1,0 +1,37 @@
+name: Portfolio Static & Integrity Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Verify Python syntax & JSON data fixtures
+        run: |
+          python - <<'EOF'
+          import ast, json
+          from pathlib import Path
+          for py in Path(".").rglob("*.py"):
+              ast.parse(py.read_text(encoding="utf-8"), filename=str(py))
+          for jf in Path(".").rglob("*.json"):
+              json.loads(jf.read_text(encoding="utf-8"))
+          print("SYNTAX_AND_JSON_OK")
+          EOF
+      - name: Verify Excel test matrix loads cleanly
+        run: |
+          python - <<'EOF'
+          import openpyxl
+          wb = openpyxl.load_workbook("docs/test_cases_master.xlsx", read_only=True)
+          assert "TestCases_EN" in wb.sheetnames and "TestCases_ZH" in wb.sheetnames
+          print("EXCEL_SHEETS_OK:", wb.sheetnames)
+          EOF

@@ -1,0 +1,47 @@
+{
+  "valid_bookings": [
+    {
+      "id": "RB-DATA-01",
+      "payload": {
+        "firstname": "Alice",
+        "lastname": "Chen",
+        "totalprice": 180,
+        "depositpaid": true,
+        "bookingdates": { "checkin": "2027-01-10", "checkout": "2027-01-14" },
+        "additionalneeds": "Breakfast"
+      }
+    },
+    {
+      "id": "RB-DATA-02",
+      "payload": {
+        "firstname": "Liam",
+        "lastname": "Park",
+        "totalprice": 0,
+        "depositpaid": false,
+        "bookingdates": { "checkin": "2027-02-01", "checkout": "2027-02-02" },
+        "additionalneeds": "None"
+      }
+    }
+  ],
+  "invalid_boundary_cases": [
+    {
+      "id": "RB-BVA-01",
+      "bug_ref": "BUG-RB-001",
+      "description": "Negative totalprice and checkout before checkin",
+      "payload": {
+        "firstname": "Neg",
+        "lastname": "Price",
+        "totalprice": -500,
+        "depositpaid": true,
+        "bookingdates": { "checkin": "2027-05-20", "checkout": "2027-05-01" },
+        "additionalneeds": "Boundary test"
+      }
+    },
+    {
+      "id": "RB-NEG-01",
+      "bug_ref": "BUG-RB-002",
+      "description": "Missing mandatory lastname/totalprice/bookingdates fields",
+      "payload": { "firstname": "OnlyFirst" }
+    }
+  ]
+}
